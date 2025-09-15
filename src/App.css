@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(26, 126, 165);
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  padding: 50px;
+}
+
+.nome {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px 5px;
+  width: 200px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.btn {
+  background-color: #7b87f5;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background-color: #6545a0;
+}
+
+.resultado {
+  font-size: 25px;
+  margin-top: 25px;
+}
+
